@@ -60,7 +60,7 @@ constexpr char WIFI_SSID[] = "YOUR_WIFI_SSID";
 constexpr char WIFI_PASSWORD[] = "YOUR_WIFI_PASSWORD";
 
 constexpr char AP_SSID[] = "AgriEye-CAM";
-constexpr char AP_PASSWORD[] = "agrieye2026";
+constexpr char AP_PASSWORD[] = "CHANGE_ME_BEFORE_FLASHING";
 constexpr char FIRMWARE_VERSION[] = "3.1.0-camera-ai-only";
 constexpr char MODEL_SHA256[] =
   "9d7dae8bf4fdbffa5da0ddba9930fd61157d5c630f409bc93e80fab6756a4609";
