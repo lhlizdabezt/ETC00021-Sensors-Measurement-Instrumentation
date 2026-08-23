@@ -1,0 +1,96 @@
+{
+  "schema": "agrieye.release/v3",
+  "version": "3.4.0",
+  "platform": "windows-x64",
+  "trainingNotebookVersion": "10.1-maxgpu-sd-field-fp32-reference",
+  "baud": 115200,
+  "tool": {
+    "version": "esptool 5.3.1",
+    "embeddedPath": "flash_tool/esptool.exe",
+    "size": 14323136,
+    "sha256": "a939e28fe2fbb53e65e46f0246a4d71b9fd6c052ef0e046182df4a4fe8bec946"
+  },
+  "targets": {
+    "camera": {
+      "displayName": "ESP32-CAM + Camera + AI + SD",
+      "firmwareVersion": "3.1.0-camera-ai-only",
+      "firmware": "firmware/AgriEye_ESP32CAM_Portable_merged.bin",
+      "size": 4194304,
+      "sha256": "f123a24b15195d20d31c72c9e2d1d1cd74f5c76c591104c056f84a7cf7cdb64e",
+      "chip": "esp32",
+      "flashSize": "4MB",
+      "writeOffset": "0x0",
+      "bootProfile": "esp32cam-io0-reset"
+    },
+    "oled": {
+      "displayName": "NodeMCU-32S + Custom Sensors + OLED",
+      "firmwareVersion": "1.9.0-oled-only-custom-drivers",
+      "firmware": "firmware/AgriEye_NodeMCU_Sensors_merged.bin",
+      "size": 4194304,
+      "sha256": "52758b6886ae2e3d79d6f8f6e392fe68bb3fbf86be1a3c1e481a000673df15d2",
+      "chip": "esp32",
+      "flashSize": "4MB",
+      "writeOffset": "0x0",
+      "bootProfile": "nodemcu-auto-reset"
+    }
+  },
+  "sourcePolicy": {
+    "requiredFiles": [
+      "AgriEye_ESP32CAM_Portable/AgriEye_ESP32CAM_Portable.ino",
+      "AgriEye_ESP32CAM_Portable/AgriEyeSdLogger.h",
+      "AgriEye_ESP32CAM_Portable/AgriEyeSdLogger.cpp",
+      "AgriEye_ESP32CAM_Portable/agri_eye_model_data.h",
+      "AgriEye_ESP32CAM_Portable/agri_eye_model_config.h",
+      "AgriEye_ESP32CAM_Portable/agri_eye_labels.h",
+      "AgriEye_ESP32CAM_Portable/agri_eye_class_info_vi.h",
+      "AgriEye_ESP32CAM_Portable/Chirale_TensorFlowLite.h",
+      "AgriEye_ESP32CAM_Portable/src/tensorflow/lite/micro/micro_interpreter.h",
+      "AgriEye_NodeMCU_Sensors/AgriEye_NodeMCU_Sensors.ino",
+      "AgriEye_NodeMCU_Sensors/AgriEyeOledSH1106.h",
+      "AgriEye_NodeMCU_Sensors/AgriEyeOledSH1106.cpp",
+      "AgriEye_NodeMCU_Sensors/LightSensorBH1750.h",
+      "AgriEye_NodeMCU_Sensors/LightSensorBH1750.cpp",
+      "AgriEye_NodeMCU_Sensors/RainSensorMKE_S12.h",
+      "AgriEye_NodeMCU_Sensors/RainSensorMKE_S12.cpp",
+      "AgriEye_NodeMCU_Sensors/SoilMoistureMKE_S13.h",
+      "AgriEye_NodeMCU_Sensors/SoilMoistureMKE_S13.cpp",
+      "flasher_source/agrieye_flasher.py",
+      "flasher_source/test_agrieye_flasher.py",
+      "flasher_source/AgriEye_Flasher.spec",
+      "training/AgriEye_OV2640_38Class_Field_Adapt_INT8.ipynb",
+      "training/validate_notebook_release.py",
+      "README_FIRST.md",
+      "QA_REPORT.md",
+      "PATCH_NOTES_V3.4.0.md",
+      "THIS_IS_V3.4.0_MOI_NHAT.txt",
+      "CAMERA_AI_RESEARCH_BRIEF.md",
+      "MODEL_V8_V9_V10_VALIDATION.md",
+      "THIRD_PARTY_NOTICES.md",
+      "flash_tool/LICENSE_ESPTOOL.txt"
+    ],
+    "approvedModel": {
+      "status": "approved-existing",
+      "size": 154864,
+      "sha256": "9d7dae8bf4fdbffa5da0ddba9930fd61157d5c630f409bc93e80fab6756a4609",
+      "rejectedCandidates": [
+        {
+          "name": "Ver8",
+          "sha256": "078d4ddcdac41df5a874eb320a630879a3650a0cf661b28ed15013b0d75eb331",
+          "status": "REVIEW_REQUIRED_FIELD_OOD"
+        },
+        {
+          "name": "Ver9",
+          "sha256": null,
+          "status": "TRAINING_FAILED_MIXED_DTYPE_AUGMENTATION"
+        },
+        {
+          "name": "Ver10",
+          "sha256": null,
+          "status": "TRAINING_FAILED_MIXED_POLICY_PROBE_THRESHOLD"
+        }
+      ]
+    },
+    "forbiddenExtensions": [".bat", ".cmd", ".ps1", ".bak", ".tmp", ".old"],
+    "forbiddenNames": ["old", "backup", "build", "dist"]
+  }
+}

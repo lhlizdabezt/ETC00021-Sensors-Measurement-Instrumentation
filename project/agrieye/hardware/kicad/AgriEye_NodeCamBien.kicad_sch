@@ -1,0 +1,1480 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2dbd3f2f-7021-4a70-bac6-e835d14f2bc8")
+	(paper "A4")
+	(title_block
+		(title "AgriEye - ESP32 NodeMCU Sensor Node")
+		(date "2026-08-22")
+		(rev "1.0")
+		(company "University of Science, VNU-HCM - 24DTV_DKD3")
+		(comment 1 "Firmware V3.4.0 pin map")
+		(comment 2 "Luong Hai Long - 22207056")
+		(comment 3 "System-level module wiring")
+		(comment 4 "All sensor modules use 3.3 V")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x06"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Expansion base exposes NodeMCU pins 1:1; net labels are the authoritative GPIO map."
+		(exclude_from_sim no)
+		(at 128 105 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "07360457-e92a-4741-93cd-e6d79cff6c85")
+	)
+	(text "Analog modules use 3.3 V so AO remains within the ESP32 ADC input range; DO outputs are intentionally unused."
+		(exclude_from_sim no)
+		(at 24 29 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "0a98fd7f-b6b5-4884-8a65-293d55ee6614")
+	)
+	(text "BH1750 + OLED SDA -> GPIO21   |   BH1750 + OLED SCL -> GPIO22"
+		(exclude_from_sim no)
+		(at 24 171 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "2cb943e2-c6dd-4635-b35b-147e990d6942")
+	)
+	(text "MKE-S13 AO -> GPIO34 (ADC1)   |   MKE-S12 AO -> GPIO35 (ADC1)"
+		(exclude_from_sim no)
+		(at 24 166 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "3840ec2e-d48d-4f1a-9180-6c608ca77a0e")
+	)
+	(text "Logical pins: 1 VCC | 2 GND | 3 AO | 4 DO (NC)"
+		(exclude_from_sim no)
+		(at 28 68 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "62beaf51-8337-42e2-aa83-11554f646a44")
+	)
+	(text "AGRIEYE - ESP32 NODEMCU-32S SENSOR NODE"
+		(exclude_from_sim no)
+		(at 24 19 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6813639e-9216-49df-8ad9-ee15dd37e62e")
+	)
+	(text "Header: 1 GND | 2 VCC | 3 SCL | 4 SDA | address 0x23"
+		(exclude_from_sim no)
+		(at 198 68 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "8281b3d3-60bf-46ef-bef5-896d6b358e94")
+	)
+	(text "Header: 1 GND | 2 VCC | 3 SCL/SCK | 4 SDA | firmware probes 0x3C, 0x3D"
+		(exclude_from_sim no)
+		(at 188 138 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "8394865c-647d-4289-986d-ea5f94dc769c")
+	)
+	(text "Logical pins: 1 VCC | 2 GND | 3 AO | 4 DO (NC)"
+		(exclude_from_sim no)
+		(at 28 138 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "895ec24e-d993-4626-a2aa-d15e677f7e49")
+	)
+	(text "All module VCC -> 3V3         |   All module GND -> common GND"
+		(exclude_from_sim no)
+		(at 24 176 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "9c6b4f6c-e5ab-4c15-8d46-8daf91c90c33")
+	)
+	(text "NET SUMMARY"
+		(exclude_from_sim no)
+		(at 24 160 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d4a6456a-b1ef-494f-98ae-32de8afd161e")
+	)
+	(text "Firmware V3.4.0 is the pin-map authority. NodeMCU is mounted on the expansion base and powered through USB."
+		(exclude_from_sim no)
+		(at 24 25 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "e67f44bb-6e26-43c1-9e3e-bb41ab7ec8a2")
+	)
+	(text "System-level module wiring. Verify the header order printed on each purchased module before making PCB footprints."
+		(exclude_from_sim no)
+		(at 24 183 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "f80a4b15-fb14-43f7-b3b7-a08e8ac11398")
+	)
+	(no_connect
+		(at 55.88 60.96)
+		(uuid "35ffc308-7385-42a0-8c08-4a2b9597ba57")
+	)
+	(no_connect
+		(at 55.88 129.54)
+		(uuid "f92d0f06-8411-4de2-a8f7-0fef97b830b3")
+	)
+	(wire
+		(pts
+			(xy 233.68 121.92) (xy 215.9 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a24e7f2-3f1c-4912-8ce2-541c5aeae2eb")
+	)
+	(wire
+		(pts
+			(xy 144.78 99.06) (xy 121.92 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e16f320-d881-4e15-a41c-64813b79ee2a")
+	)
+	(wire
+		(pts
+			(xy 55.88 53.34) (xy 38.1 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43c3664b-52cf-4e5e-910d-42f7e85cfe5c")
+	)
+	(wire
+		(pts
+			(xy 144.78 93.98) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4649b797-4a60-497a-9a96-5b69624d9bb3")
+	)
+	(wire
+		(pts
+			(xy 233.68 124.46) (xy 215.9 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54094ff4-7a65-4c0d-8da3-7322ffe8c2d6")
+	)
+	(wire
+		(pts
+			(xy 55.88 58.42) (xy 30.48 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55b6b762-a82d-4f48-bbe6-c6c4190f6f3a")
+	)
+	(wire
+		(pts
+			(xy 233.68 127) (xy 205.74 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66578756-c00a-4f65-bd53-dcb0d692c704")
+	)
+	(wire
+		(pts
+			(xy 233.68 58.42) (xy 205.74 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6782d81a-cc12-417a-b355-b269e369d5a7")
+	)
+	(wire
+		(pts
+			(xy 55.88 121.92) (xy 38.1 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "759290b5-e74d-4eeb-9b10-d075baf5e4bb")
+	)
+	(wire
+		(pts
+			(xy 233.68 55.88) (xy 215.9 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ba5dbd-e9e9-4360-a42d-539e582de02d")
+	)
+	(wire
+		(pts
+			(xy 233.68 60.96) (xy 205.74 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80c7cc7e-7d70-4404-8cf3-bd1a9bcc61fa")
+	)
+	(wire
+		(pts
+			(xy 144.78 91.44) (xy 121.92 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8762b942-af17-48a5-91e4-2b6b28874825")
+	)
+	(wire
+		(pts
+			(xy 233.68 129.54) (xy 205.74 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a219046d-ab93-432e-82c2-6a53c26029bd")
+	)
+	(wire
+		(pts
+			(xy 233.68 53.34) (xy 215.9 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd8c5f94-a6f7-43a3-b6e0-5ce1723628f3")
+	)
+	(wire
+		(pts
+			(xy 144.78 88.9) (xy 121.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0093a64-e5d4-4775-a2a3-2860fb3f008d")
+	)
+	(wire
+		(pts
+			(xy 144.78 96.52) (xy 121.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd619d46-4e0e-4a5e-96ed-401116a44617")
+	)
+	(wire
+		(pts
+			(xy 55.88 127) (xy 30.48 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0f47c79-6516-4c48-8860-623f679788ea")
+	)
+	(wire
+		(pts
+			(xy 144.78 86.36) (xy 121.92 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7b9e59e-2a42-428a-8e46-66ad02af0b38")
+	)
+	(wire
+		(pts
+			(xy 55.88 55.88) (xy 38.1 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb146fe8-07fa-4338-a1c7-1745365c9bbc")
+	)
+	(wire
+		(pts
+			(xy 55.88 124.46) (xy 38.1 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa234018-881c-4f35-afdd-6c32528abdb5")
+	)
+	(label "I2C_SDA_GPIO21"
+		(at 121.92 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0633b95d-2903-4fe8-9bfa-055f3cda78a1")
+	)
+	(label "I2C_SDA_GPIO21"
+		(at 205.74 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0d8050b2-a2a0-477c-a913-800e565c7e06")
+	)
+	(label "RAIN_AO_GPIO35"
+		(at 121.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1187e7b5-372b-44fa-8195-92c396f0c029")
+	)
+	(label "3V3"
+		(at 215.9 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1448281f-fbc0-4e85-9224-2e12d4a5686b")
+	)
+	(label "GND"
+		(at 38.1 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2cd615d4-79a4-4652-ae8c-dd1f924a3b22")
+	)
+	(label "SOIL_AO_GPIO34"
+		(at 121.92 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "481105c4-1ebc-45d3-99af-1fc0a0d52661")
+	)
+	(label "I2C_SCL_GPIO22"
+		(at 121.92 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4ffe8eb7-d009-46af-826a-efbbd9bfd17f")
+	)
+	(label "3V3"
+		(at 38.1 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "672e4ff2-35d1-48c2-b2e9-235302020681")
+	)
+	(label "RAIN_AO_GPIO35"
+		(at 30.48 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "79534a00-12bb-4939-9153-e544d6489785")
+	)
+	(label "I2C_SCL_GPIO22"
+		(at 205.74 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7d6c0541-b2c0-420e-9c82-d5ffca17b633")
+	)
+	(label "GND"
+		(at 121.92 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "85b33263-6851-4b1d-b8fa-53bc374b74bb")
+	)
+	(label "3V3"
+		(at 121.92 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "904ca5c8-c593-41d3-b71a-6916080b6f7c")
+	)
+	(label "SOIL_AO_GPIO34"
+		(at 30.48 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a789eaa2-1791-401a-85f7-332151c01075")
+	)
+	(label "3V3"
+		(at 215.9 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bda91782-11af-4505-9ef5-c02a2467228a")
+	)
+	(label "GND"
+		(at 215.9 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c43fc1c2-62dd-4b41-b899-70c463ea4046")
+	)
+	(label "GND"
+		(at 215.9 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c53d9b7b-eca3-443a-a32d-00913998a3c0")
+	)
+	(label "GND"
+		(at 38.1 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c92c98cb-aebd-4ede-8874-0d880ca8abe4")
+	)
+	(label "I2C_SDA_GPIO21"
+		(at 205.74 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c9673e6b-1ef3-44a9-9cfd-d96b46a6ce93")
+	)
+	(label "3V3"
+		(at 38.1 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d4c78a0e-d7ac-4943-b0bf-7c291132143b")
+	)
+	(label "I2C_SCL_GPIO22"
+		(at 205.74 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e3835f60-6aae-4d8b-81e9-d9e152f65483")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 149.86 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "342291b8-4dce-451a-a4e3-a8f2b746a223")
+		(property "Reference" "A1"
+			(at 154.94 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESP32 NodeMCU-32S + expansion base"
+			(at 154.94 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "AgriEye system-level module connector; verify physical header order before PCB layout"
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "6c8cd25e-c189-43c7-89eb-011c4499a533")
+		)
+		(pin "1"
+			(uuid "98dabeec-78d4-45f2-866e-6ba0b13389a2")
+		)
+		(pin "5"
+			(uuid "986de109-f535-4c6b-8b67-fc394c100c54")
+		)
+		(pin "3"
+			(uuid "e810ca9b-5400-4ae2-b269-a6c7d198ba2e")
+		)
+		(pin "6"
+			(uuid "e6f268e8-a3c5-499f-aad8-3307e3249aac")
+		)
+		(pin "2"
+			(uuid "8dbf22ee-d109-4403-bdf7-76e1b302b42d")
+		)
+		(instances
+			(project "AgriEye_NodeCamBien"
+				(path "/2dbd3f2f-7021-4a70-bac6-e835d14f2bc8"
+					(reference "A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 60.96 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63a84699-e96d-4180-ae9e-e3253e655867")
+		(property "Reference" "U1"
+			(at 66.04 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKE-S13 soil-moisture module"
+			(at 66.04 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "AgriEye system-level module connector; verify physical header order before PCB layout"
+			(at 60.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1ef23d96-ec80-42b8-b013-d5e41970c920")
+		)
+		(pin "2"
+			(uuid "978182ce-45c9-4b51-b8ed-63cf8e6e8092")
+		)
+		(pin "4"
+			(uuid "18c779ce-c556-4264-91de-4e3d80bcdb18")
+		)
+		(pin "1"
+			(uuid "68ecd18d-ccd5-494a-90c2-8cf4019709e2")
+		)
+		(instances
+			(project "AgriEye_NodeCamBien"
+				(path "/2dbd3f2f-7021-4a70-bac6-e835d14f2bc8"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 238.76 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "735a0bfb-a4d9-4c0c-ba9b-bffcde20dd1c")
+		(property "Reference" "U3"
+			(at 243.84 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BH1750 light-sensor module"
+			(at 243.84 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "AgriEye system-level module connector; verify physical header order before PCB layout"
+			(at 238.76 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "50869818-7c49-483a-ac8c-4426b5e0c9f3")
+		)
+		(pin "2"
+			(uuid "dbbad2cb-1675-440e-86cc-961beec30bb3")
+		)
+		(pin "4"
+			(uuid "7b80174d-048e-400f-bb76-80d815ddb001")
+		)
+		(pin "1"
+			(uuid "669c206e-be51-4780-8413-41e882651017")
+		)
+		(instances
+			(project "AgriEye_NodeCamBien"
+				(path "/2dbd3f2f-7021-4a70-bac6-e835d14f2bc8"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 238.76 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8e5d87a-61ec-4b3a-bacf-d0a52fb519fa")
+		(property "Reference" "DS1"
+			(at 243.84 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OLED SH1106 1.3-inch 128x64"
+			(at 243.84 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "AgriEye system-level module connector; verify physical header order before PCB layout"
+			(at 238.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "76261936-1eae-4cef-bbd6-9b1b8fcd281d")
+		)
+		(pin "2"
+			(uuid "a9559ef9-3188-4967-8344-08f3733f1dda")
+		)
+		(pin "4"
+			(uuid "f6f7c082-68dd-4722-b14d-9e0afbe06477")
+		)
+		(pin "1"
+			(uuid "594f89b3-9a98-4101-81c5-02c6f6befc54")
+		)
+		(instances
+			(project "AgriEye_NodeCamBien"
+				(path "/2dbd3f2f-7021-4a70-bac6-e835d14f2bc8"
+					(reference "DS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 60.96 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc4caa28-fb91-4eb0-8f9d-a9e037a639e0")
+		(property "Reference" "U2"
+			(at 66.04 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKE-S12 rain module"
+			(at 66.04 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "AgriEye system-level module connector; verify physical header order before PCB layout"
+			(at 60.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "f8e585dc-e7ac-45e4-89e0-c5332b8f0c8d")
+		)
+		(pin "2"
+			(uuid "3ccc67ee-5d06-447e-85d8-ce1a60d2c872")
+		)
+		(pin "4"
+			(uuid "3d98ae63-ef87-4e68-9e78-1249c805892f")
+		)
+		(pin "1"
+			(uuid "bc6ca808-ea30-4b69-95a8-49f3449fae7c")
+		)
+		(instances
+			(project "AgriEye_NodeCamBien"
+				(path "/2dbd3f2f-7021-4a70-bac6-e835d14f2bc8"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

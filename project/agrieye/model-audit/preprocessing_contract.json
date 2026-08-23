@@ -1,0 +1,56 @@
+{
+  "capture": {
+    "board": "ESP32-CAM AI-Thinker",
+    "camera": "OV2640",
+    "format": "JPEG",
+    "recommended_frame_size": "VGA 640x480",
+    "center_crop": "480x480",
+    "jpeg_quality_ov2640": "10-15; lower is higher quality",
+    "focus": "manual lens focus using the final working distance"
+  },
+  "pipeline": [
+    "decode JPEG to RGB888",
+    "center square crop",
+    "bilinear resize to 96x96",
+    "keep RGB channel order",
+    "quantize q=round(x/scale)+zero_point"
+  ],
+  "training_only": {
+    "plantseg_roi": "COCO/mask-guided padded lesion ROI; train only",
+    "evaluation": "full images only; no ROI-derived validation or test samples"
+  },
+  "input": {
+    "shape": [
+      1,
+      96,
+      96,
+      3
+    ],
+    "dtype": "int8",
+    "scale": 1.0,
+    "zero_point": -128
+  },
+  "output": {
+    "shape": [
+      1,
+      38
+    ],
+    "dtype": "int8",
+    "scale": 0.00390625,
+    "zero_point": -128
+  },
+  "open_set": {
+    "training": "uniform-target outlier exposure over 38 known classes",
+    "confidence_threshold": 0.325,
+    "margin_threshold": 0.02,
+    "selection_mode": "diagnostic_fallback",
+    "accepted_count": 304,
+    "accepted_precision": 0.2532894736842105,
+    "target_coverage": 0.1561376476630714,
+    "unknown_rejection": 0.8268551236749117,
+    "unknown_index": -1,
+    "calibration_source": "PlantSeg/PlantWild/PlantDoc ngoài taxonomy",
+    "ood_auroc_confidence_validation": 0.445754181934334,
+    "ood_auroc_confidence_held_out": 0.5163507728545528
+  }
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="650" viewBox="0 0 1280 650">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#12355b"/></marker>
+    <marker id="l" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#e3a008"/></marker>
+    <style>.t{font-family:'Times New Roman',serif;fill:#17212b}.h{font-size:30px;font-weight:700}.m{font-size:24px}.s{font-size:20px}.w{stroke:#12355b;stroke-width:4;fill:none}.g{stroke:#66798a;stroke-width:2.5;fill:none}</style>
+  </defs>
+  <rect x="20" y="20" width="1240" height="610" rx="22" fill="#f7fafc" stroke="#c8d5df" stroke-width="3"/>
+  <text x="640" y="65" text-anchor="middle" class="t h">Mạch khuếch đại chuyển dòng thành áp (TIA) một nguồn</text>
+
+  <line x1="200" y1="300" x2="500" y2="300" class="w"/>
+  <circle cx="500" cy="300" r="6" fill="#12355b"/>
+  <polygon points="500,215 500,385 720,300" fill="#eef4f7" stroke="#12355b" stroke-width="4"/>
+  <text x="522" y="280" class="t h">−</text>
+  <text x="522" y="355" class="t h">+</text>
+  <line x1="500" y1="345" x2="410" y2="345" class="w"/>
+  <circle cx="400" cy="345" r="6" fill="#12355b"/>
+  <text x="320" y="352" class="t m">V<tspan baseline-shift="sub" font-size="17">ref</tspan></text>
+  <line x1="720" y1="300" x2="1085" y2="300" class="w"/>
+  <text x="1100" y="308" class="t m">V<tspan baseline-shift="sub" font-size="17">out</tspan></text>
+
+  <line x1="190" y1="226" x2="190" y2="374" class="w"/>
+  <polygon points="150,250 230,250 190,310" fill="#ffffff" stroke="#12355b" stroke-width="4"/>
+  <line x1="150" y1="320" x2="230" y2="320" class="w"/>
+  <line x1="190" y1="320" x2="190" y2="420" class="w"/>
+  <line x1="190" y1="420" x2="190" y2="462" class="w"/>
+  <line x1="150" y1="462" x2="230" y2="462" class="w"/>
+  <line x1="160" y1="478" x2="220" y2="478" class="w"/>
+  <line x1="172" y1="494" x2="208" y2="494" class="w"/>
+  <line x1="95" y1="185" x2="155" y2="240" stroke="#e3a008" stroke-width="5" marker-end="url(#l)"/>
+  <line x1="145" y1="160" x2="182" y2="225" stroke="#e3a008" stroke-width="5" marker-end="url(#l)"/>
+  <text x="72" y="150" class="t m">P<tspan baseline-shift="sub" font-size="17">opt</tspan></text>
+  <text x="78" y="404" class="t m">BPW34</text>
+
+  <line x1="500" y1="300" x2="500" y2="128" class="w"/>
+  <line x1="500" y1="128" x2="570" y2="128" class="w"/>
+  <polyline points="570,128 600,105 630,151 660,105 690,151 720,105 750,151 780,128" class="w"/>
+  <line x1="780" y1="128" x2="920" y2="128" class="w"/>
+  <line x1="920" y1="128" x2="920" y2="300" class="w"/>
+  <text x="675" y="96" text-anchor="middle" class="t m">R<tspan baseline-shift="sub" font-size="17">f</tspan></text>
+
+  <line x1="560" y1="185" x2="860" y2="185" class="w"/>
+  <line x1="560" y1="185" x2="560" y2="300" class="w"/>
+  <line x1="860" y1="185" x2="860" y2="300" class="w"/>
+  <line x1="690" y1="165" x2="690" y2="205" class="w"/>
+  <line x1="730" y1="165" x2="730" y2="205" class="w"/>
+  <text x="710" y="235" text-anchor="middle" class="t m">C<tspan baseline-shift="sub" font-size="17">f</tspan></text>
+
+  <rect x="860" y="400" width="310" height="120" rx="14" fill="#eef4f7" stroke="#1f7a8c" stroke-width="3"/>
+  <text x="1015" y="438" text-anchor="middle" class="t m" font-weight="700">ADC / bộ so sánh</text>
+  <text x="1015" y="475" text-anchor="middle" class="t s">lọc số · ngưỡng · PLC</text>
+  <line x1="1015" y1="400" x2="1015" y2="320" class="g" marker-end="url(#a)"/>
+
+  <rect x="275" y="545" width="730" height="50" rx="10" fill="#fff6d8" stroke="#d1a11c" stroke-width="2"/>
+  <text x="640" y="578" text-anchor="middle" class="t m">V<tspan baseline-shift="sub" font-size="17">out</tspan> = V<tspan baseline-shift="sub" font-size="17">ref</tspan> − I<tspan baseline-shift="sub" font-size="17">ph</tspan>R<tspan baseline-shift="sub" font-size="17">f</tspan> ; C<tspan baseline-shift="sub" font-size="17">f</tspan> giới hạn băng thông và tăng dự trữ pha</text>
+</svg>

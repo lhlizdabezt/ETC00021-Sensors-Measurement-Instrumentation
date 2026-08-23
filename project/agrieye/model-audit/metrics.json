@@ -1,0 +1,136 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "selected_checkpoint": "full_backbone_adapted",
+  "validation_domain": "plantseg + plantwild + plantdoc validation",
+  "float": {
+    "plantvillage_clean": {
+      "samples": 16869,
+      "class_coverage": 1.0,
+      "accuracy": 0.9159997628786531,
+      "macro_f1_present": 0.9151665668433038,
+      "macro_f1_all38": 0.9151665668433038,
+      "crop_confusion": 0.054715750785464465
+    },
+    "plantvillage_ov2640_stress": {
+      "samples": 16869,
+      "class_coverage": 1.0,
+      "accuracy": 0.4473294208311103,
+      "macro_f1_present": 0.4345546956551054,
+      "macro_f1_all38": 0.4345546956551054,
+      "crop_confusion": 0.411227695773312
+    },
+    "plantseg_field_full_image": {
+      "samples": 157,
+      "class_coverage": 0.42105263157894735,
+      "accuracy": 0.2802547770700637,
+      "macro_f1_present": 0.29031615526180743,
+      "macro_f1_all38": 0.12223838116286628,
+      "crop_confusion": 0.6050955414012739
+    },
+    "plantwild_field": {
+      "samples": 534,
+      "class_coverage": 0.7105263157894737,
+      "accuracy": 0.16292134831460675,
+      "macro_f1_present": 0.15898382598755234,
+      "macro_f1_all38": 0.11296219214905034,
+      "crop_confusion": 0.7191011235955056
+    },
+    "plantdoc_field": {
+      "samples": 1256,
+      "class_coverage": 0.7105263157894737,
+      "accuracy": 0.10429936305732485,
+      "macro_f1_present": 0.09261361038180708,
+      "macro_f1_all38": 0.06580440737654714,
+      "crop_confusion": 0.7961783439490446
+    },
+    "field_combined": {
+      "samples": 1947,
+      "class_coverage": 0.8157894736842105,
+      "accuracy": 0.13456599897277863,
+      "macro_f1_present": 0.11849688213288692,
+      "macro_f1_all38": 0.09666850910840774,
+      "crop_confusion": 0.7596302003081664
+    },
+    "plantseg_held_out_test_full_image": {
+      "samples": 364,
+      "class_coverage": 0.42105263157894735,
+      "accuracy": 0.26373626373626374,
+      "macro_f1_present": 0.26109387441366344,
+      "macro_f1_all38": 0.10993426291101618,
+      "crop_confusion": 0.5741758241758241
+    },
+    "plantwild_held_out_test": {
+      "samples": 1114,
+      "class_coverage": 0.7105263157894737,
+      "accuracy": 0.1570915619389587,
+      "macro_f1_present": 0.15118126271905186,
+      "macro_f1_all38": 0.10741826561616842,
+      "crop_confusion": 0.7082585278276481
+    },
+    "plantdoc_held_out_test": {
+      "samples": 454,
+      "class_coverage": 0.7105263157894737,
+      "accuracy": 0.11233480176211454,
+      "macro_f1_present": 0.09669170904904618,
+      "macro_f1_all38": 0.0687020037980065,
+      "crop_confusion": 0.7158590308370044
+    },
+    "field_combined_held_out_test": {
+      "samples": 1932,
+      "class_coverage": 0.8157894736842105,
+      "accuracy": 0.16666666666666666,
+      "macro_f1_present": 0.14075822844117858,
+      "macro_f1_all38": 0.11482908109675091,
+      "crop_confusion": 0.6847826086956522
+    }
+  },
+  "float_subset": {
+    "samples": 1947,
+    "class_coverage": 0.8157894736842105,
+    "accuracy": 0.13456599897277863,
+    "macro_f1_present": 0.11849688213288692,
+    "macro_f1_all38": 0.09666850910840774,
+    "crop_confusion": 0.7596302003081664
+  },
+  "int8": {
+    "samples": 1947,
+    "class_coverage": 0.8157894736842105,
+    "accuracy": 0.13559322033898305,
+    "macro_f1_present": 0.12147241086667945,
+    "macro_f1_all38": 0.09909591412808061,
+    "crop_confusion": 0.765793528505393
+  },
+  "int8_held_out_test": {
+    "samples": 1932,
+    "class_coverage": 0.8157894736842105,
+    "accuracy": 0.16407867494824016,
+    "macro_f1_present": 0.1388416291760672,
+    "macro_f1_all38": 0.1132655395910022,
+    "crop_confusion": 0.6909937888198758
+  },
+  "held_out_test_domain": "plantseg + plantwild + plantdoc test",
+  "int8_accuracy_drop": -0.0010272213662044227,
+  "ood_auroc_confidence_validation": 0.445754181934334,
+  "ood_auroc_confidence_held_out": 0.5163507728545528,
+  "unknown_calibration_source": "PlantSeg/PlantWild/PlantDoc ngoài taxonomy",
+  "unknown_held_out_source": "PlantSeg/PlantWild/PlantDoc ngoài taxonomy held-out test",
+  "threshold_selection": {
+    "mode": "diagnostic_fallback",
+    "confidence": 0.325,
+    "margin": 0.02,
+    "accepted_count": 304,
+    "accepted_precision": 0.2532894736842105,
+    "target_coverage": 0.1561376476630714,
+    "unknown_rejection": 0.8268551236749117,
+    "held_out_accepted_count": 404,
+    "held_out_accepted_precision": 0.3094059405940594,
+    "held_out_target_coverage": 0.20910973084886128,
+    "held_out_unknown_rejection": 0.8017309205350118,
+    "held_out_gate_passed": false
+  },
+  "quality_gates": {
+    "float_field_domain": false,
+    "int8": true,
+    "unknown_rejection": false
+  }
+}

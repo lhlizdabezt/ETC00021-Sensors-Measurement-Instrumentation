@@ -1,0 +1,6 @@
+MicroMutableOpResolver<5> resolver;
+resolver.AddConv2D();
+resolver.AddDepthwiseConv2D();
+resolver.AddFullyConnected();
+resolver.AddMean();
+resolver.AddSoftmax();

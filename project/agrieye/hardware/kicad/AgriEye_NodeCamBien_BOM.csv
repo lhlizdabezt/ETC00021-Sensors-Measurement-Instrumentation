@@ -1,0 +1,6 @@
+"Reference","Component","Footprint","Quantity"
+"A1","ESP32 NodeMCU-32S + expansion base","","1"
+"DS1","OLED SH1106 1.3-inch 128x64","","1"
+"U1","MKE-S13 soil-moisture module","","1"
+"U2","MKE-S12 rain module","","1"
+"U3","BH1750 light-sensor module","","1"
