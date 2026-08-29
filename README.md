@@ -11,7 +11,7 @@
 
 # ETC00021 - Sensors, Measurement and Instrumentation
 
-This repository is the public academic record for **ETC00021 Cam bien, do, may do** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. Its main project is **AgriEye**, an offline ESP32-based prototype that combines environmental sensing, an OLED sensor node, local camera streaming and 38-class plant-leaf inference.
+This repository is the public academic record for **ETC00021 Sensors, Measurement, and Instrumentation** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. Its main project is **AgriEye**, an offline ESP32-based prototype that combines environmental sensing, an OLED sensor node, local camera streaming and 38-class plant-leaf inference.
 
 The repository is evidence-first: it includes reports, reviewable application source, model manifests and metrics, a training notebook, hardware design files and presentation material. Existing class submissions remain in Vietnamese; all repository guidance and status statements are in US English.
 
@@ -25,6 +25,17 @@ The repository is evidence-first: it includes reports, reviewable application so
   <tr>
     <td align="center">ESP32-CAM image-capture bench test</td>
     <td align="center">Local camera and inference interface</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%"><img src="project/agrieye/hardware/kicad/AgriEye_NodeCamBien_Preview.png" alt="KiCad preview of the AgriEye ESP32 NodeMCU sensor node" width="100%" /></td>
+    <td width="50%"><img src="project/agrieye/report/assets/field_20260820_093302.jpg" alt="AgriEye field-sensor prototype evidence" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Shared sensor-node KiCad preview; contribution attribution is listed below</td>
+    <td align="center">Field-sensor prototype evidence from the AgriEye course project</td>
   </tr>
 </table>
 

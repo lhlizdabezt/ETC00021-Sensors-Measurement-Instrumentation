@@ -4,33 +4,33 @@
     <style>.t{font-family:'Times New Roman',serif;fill:#17212b}.light{fill:#ffffff}.h{font-size:30px;font-weight:700}.m{font-size:24px}.s{font-size:20px}.xs{font-size:18px}.w{stroke:#12355b;stroke-width:4;fill:none}.d{stroke:#e3a008;stroke-width:7;stroke-dasharray:18 12;fill:none}</style>
   </defs>
   <rect x="20" y="20" width="1280" height="610" rx="22" fill="#f7fafc" stroke="#c8d5df" stroke-width="3"/>
-  <text x="660" y="65" text-anchor="middle" class="t h">Cảm biến quang thu–phát độc lập trên băng tải</text>
+  <text x="660" y="65" text-anchor="middle" class="t h">Independent Through-Beam Sensor on a Conveyor</text>
 
   <rect x="90" y="165" width="190" height="145" rx="18" fill="#12355b"/>
   <circle cx="250" cy="238" r="33" fill="#f8d34b" stroke="#ffffff" stroke-width="5"/>
-  <text x="160" y="205" text-anchor="middle" class="t light m">Bộ phát</text>
+  <text x="160" y="205" text-anchor="middle" class="t light m">Emitter</text>
   <text x="160" y="264" text-anchor="middle" class="t light s">LED IR</text>
-  <text x="160" y="290" text-anchor="middle" class="t light xs">850–950 nm</text>
+  <text x="160" y="290" text-anchor="middle" class="t light xs">850-950 nm</text>
 
   <rect x="1035" y="165" width="190" height="145" rx="18" fill="#1f7a8c"/>
   <circle cx="1065" cy="238" r="33" fill="#d8eef2" stroke="#ffffff" stroke-width="5"/>
-  <text x="1152" y="205" text-anchor="middle" class="t light m">Bộ thu</text>
+  <text x="1152" y="205" text-anchor="middle" class="t light m">Receiver</text>
   <text x="1152" y="264" text-anchor="middle" class="t light s">BPW34</text>
   <text x="1152" y="290" text-anchor="middle" class="t light xs">+ TIA</text>
 
   <line x1="285" y1="238" x2="1030" y2="238" class="d"/>
   <rect x="575" y="145" width="185" height="220" rx="10" fill="#c78b4a" stroke="#7c5125" stroke-width="4"/>
   <path d="M575 205 L667 252 L760 205" fill="none" stroke="#7c5125" stroke-width="3"/>
-  <text x="668" y="333" text-anchor="middle" class="t m">sản phẩm</text>
+  <text x="668" y="333" text-anchor="middle" class="t m">item</text>
   <line x1="290" y1="125" x2="560" y2="125" class="w" marker-end="url(#a)"/>
-  <text x="420" y="110" text-anchor="middle" class="t s">tia sáng liên tục</text>
+  <text x="420" y="110" text-anchor="middle" class="t s">continuous light beam</text>
   <line x1="770" y1="125" x2="1010" y2="125" class="w" marker-end="url(#a)"/>
-  <text x="890" y="110" text-anchor="middle" class="t s">tia bị che → phát hiện</text>
+  <text x="890" y="110" text-anchor="middle" class="t s">interrupted beam: detected</text>
 
   <rect x="85" y="425" width="1140" height="70" rx="8" fill="#aeb7bf" stroke="#5c6872" stroke-width="3"/>
   <g fill="#6d7780">
     <circle cx="145" cy="460" r="25"/><circle cx="235" cy="460" r="25"/><circle cx="325" cy="460" r="25"/><circle cx="415" cy="460" r="25"/><circle cx="505" cy="460" r="25"/><circle cx="595" cy="460" r="25"/><circle cx="685" cy="460" r="25"/><circle cx="775" cy="460" r="25"/><circle cx="865" cy="460" r="25"/><circle cx="955" cy="460" r="25"/><circle cx="1045" cy="460" r="25"/><circle cx="1135" cy="460" r="25"/>
   </g>
   <line x1="250" y1="540" x2="1040" y2="540" class="w" marker-end="url(#a)"/>
-  <text x="645" y="578" text-anchor="middle" class="t m">Đếm sản phẩm · xác định vị trí · liên động an toàn · đồng bộ cơ cấu chấp hành</text>
+  <text x="645" y="578" text-anchor="middle" class="t m">Item counting / position / safety interlock / actuator synchronization</text>
 </svg>

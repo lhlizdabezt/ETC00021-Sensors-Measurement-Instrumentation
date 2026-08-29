@@ -1,5 +1,12 @@
 # Release notes
 
+## v1.0.1 - Publication and documentation QA
+
+- Refined the public repository description so the top-level guidance uses US English throughout.
+- Revalidated the curated 170-file public boundary, including source, reports, presentation files, model-audit records, hardware files and visual evidence.
+- Preserved the original Vietnamese faculty submissions as assessed source artifacts and retained the explicit `REVIEW_REQUIRED` model decision.
+- Keeps the public repository separate from lecture recordings, peer submissions, private working directories, generated QA previews and unredistributable datasets.
+
 ## v1.0.0 - Public academic portfolio
 
 - Separates ETC00021 theory and project work from the ETC00085 laboratory course.
