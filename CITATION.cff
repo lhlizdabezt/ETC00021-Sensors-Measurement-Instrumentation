@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If this academic repository informs your work, cite the repository and the relevant report."
 title: "ETC00021 Sensors, Measurement and Instrumentation"
 type: software
-version: 1.0.0
-date-released: 2026-08-24
+version: 1.0.2
+date-released: 2026-12-07
 authors:
   - family-names: Luong
     given-names: Hai Long
@@ -12,5 +12,5 @@ authors:
   - family-names: Tran
     given-names: Tan Dat
 repository-code: "https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation"
-url: "https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/releases/latest"
+url: "https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/releases/tag/v1.0.2"
 license: "LicenseRef-Academic-Portfolio-Notice"

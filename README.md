@@ -64,6 +64,12 @@ The multidomain model export in this repository is **not deployment-approved**. 
 
 The firmware release therefore retains the previously approved embedded model. See the [model card](project/agrieye/model-audit/MODEL_CARD.md), [metrics](project/agrieye/model-audit/metrics.json) and [validation record](project/agrieye/docs/firmware-qa/MODEL_V8_V9_V10_VALIDATION.md) before interpreting any accuracy figure.
 
+## BPW34 photodiode study
+
+![Cross section of a reverse-biased silicon PIN photodiode showing the anode, cathode, field direction, and carrier separation](assignments/photodiode/assets/pin_structure.svg)
+
+The [BPW34 report](assignments/photodiode/photodiode-bpw34-report.pdf) derives responsivity and quantum efficiency from the datasheet test conditions and examines transimpedance gain, noise, and bandwidth. The diagram shows the junction field pointing from N+ to P+ under reverse bias. [Hamamatsu technical note](https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si_pd_kspd9001e.pdf#page=2)
+
 ## Repository map
 
 ```text
@@ -98,7 +104,7 @@ typst compile assignments/photodiode/main.typ assignments/photodiode/photodiode-
 
 ### 3. Build the firmware
 
-The Git tree contains the application-specific source for review. Download the **AgriEye v3.4.0 complete QA bundle** from the latest release for the vendored TensorFlow Lite Micro tree, prebuilt binaries and verified flasher.
+The Git tree contains the application-specific source for review. Download the [AgriEye v3.4.0 complete QA bundle](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/releases/tag/v1.0.1) for the vendored TensorFlow Lite Micro tree, prebuilt binaries and verified flasher.
 
 Before flashing:
 
