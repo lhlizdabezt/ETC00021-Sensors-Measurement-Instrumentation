@@ -13,7 +13,7 @@
 
 This repository is the public academic record for **ETC00021 Sensors, Measurement, and Instrumentation** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. Its main project is **AgriEye**, an offline ESP32-based prototype that combines environmental sensing, an OLED sensor node, local camera streaming and 38-class plant-leaf inference.
 
-The repository is evidence-first: it includes reports, reviewable application source, model manifests and metrics, a training notebook, hardware design files and presentation material. Existing class submissions remain in Vietnamese; all repository guidance and status statements are in US English.
+Start with the AgriEye bench images and model results below. The repository includes the application firmware, training notebook, model audit, KiCad files, and course submissions. The submitted reports and slides retain their original Vietnamese text.
 
 ## Project evidence
 
@@ -52,7 +52,7 @@ The repository is evidence-first: it includes reports, reviewable application so
 
 ## Model status: review required
 
-The multidomain model export in this repository is **not deployment-approved**. Reporting this limit is part of the engineering result, not an omitted success claim.
+The multidomain INT8 candidate remains under review. The clean and field results below use different data and numeric formats.
 
 | Metric | Recorded result |
 |---|---:|
@@ -97,14 +97,15 @@ cd ETC00021-Sensors-Measurement-Instrumentation
 Install [Typst](https://typst.app/open-source/) and run:
 
 ```bash
-typst compile project/agrieye/report/main.typ project/agrieye/report/group-report.pdf
-typst compile project/agrieye/report/BaoCaoCaNhan.typ project/agrieye/report/personal-report-luong-hai-long.pdf
-typst compile assignments/photodiode/main.typ assignments/photodiode/photodiode-bpw34-report.pdf
+mkdir -p build/review
+typst compile project/agrieye/report/main.typ build/review/group-report.pdf
+typst compile project/agrieye/report/BaoCaoCaNhan.typ build/review/personal-report.pdf
+typst compile assignments/photodiode/main.typ build/review/bpw34-report.pdf
 ```
 
 ### 3. Build the firmware
 
-The Git tree contains the application-specific source for review. Download the [AgriEye v3.4.0 complete QA bundle](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/releases/tag/v1.0.1) for the vendored TensorFlow Lite Micro tree, prebuilt binaries and verified flasher.
+The Git tree contains the application-specific source for review. Download the [AgriEye v3.4.0 complete QA bundle](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/releases/download/v1.0.0/AgriEye_v3.4.0_complete_QA_bundle.zip) for the vendored TensorFlow Lite Micro tree, prebuilt binaries, and Windows flasher.
 
 Before flashing:
 
@@ -122,10 +123,10 @@ Open [`AgriEye_OV2640_38Class_Field_Adapt_INT8.ipynb`](project/agrieye/training/
 
 | Deliverable | Primary attribution |
 |---|---|
-| AgriEye camera, dataset, notebook, TFLM model, local web interface and microSD workflow | Luong Hai Long - 22207056 |
-| MKE-S12 driver and sensor-node schematic | Nguyen Tuan Kiet - 24207024 |
-| MKE-S13 driver, component preparation, node assembly and OLED work | Tran Tan Dat - 24207008 |
-| BPW34 photodiode assignment | Luong Hai Long - 22207056 |
+| AgriEye camera, dataset, notebook, TFLM model, local web interface and microSD workflow | Luong Hai Long |
+| MKE-S12 driver and sensor-node schematic | Nguyen Tuan Kiet |
+| MKE-S13 driver, component preparation, node assembly and OLED work | Tran Tan Dat |
+| BPW34 photodiode assignment | Luong Hai Long |
 
 The signed course allocation is preserved in [`work-assignment.pdf`](project/agrieye/report/work-assignment.pdf). The reports define the authoritative contribution boundary.
 
