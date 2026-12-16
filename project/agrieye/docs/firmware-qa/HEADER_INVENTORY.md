@@ -1,32 +1,29 @@
-# Kiểm kê source và phụ thuộc — AgriEye 3.4.0
+# AgriEye 3.4.0 source inventory
 
 ## ESP32-CAM
 
-| Thành phần | Vai trò | Nguồn |
-|---|---|---|
-| `AgriEyeSdLogger.h/.cpp` | SD_MMC 1-bit, ảnh/metadata thực địa, quota | Dự án tự viết |
-| `agri_eye_model_config.h` | Shape, quantization, reject thresholds | Notebook sinh |
-| `agri_eye_labels.h` | 38 label model | Notebook sinh |
-| `agri_eye_class_info_vi.h` | Tên cây/bệnh tiếng Việt | Dự án quản lý |
-| `agri_eye_model_data.h` | Model INT8 nhúng | Notebook sinh |
-| `Chirale_TensorFlowLite.h`, `src/tensorflow/**` | Runtime TinyML | Vendored, Apache-2.0 |
+The [camera sketch](../../firmware/esp32-cam) uses the following components.
 
-`Arduino.h`, `WiFi.h`, `WebServer.h`, `esp_camera.h`, `img_converters.h`, `esp_heap_caps.h`, `FS.h` và `SD_MMC.h` thuộc ESP32 board core/compiler. Không còn protocol/receiver cảm biến trong camera.
+| File or group | Responsibility | Source |
+| --- | --- | --- |
+| AgriEyeSdLogger | One-bit SD_MMC, photo and metadata storage, quota | Project |
+| agri_eye_model_config.h | Tensor dimensions, scales, thresholds | Notebook export |
+| agri_eye_labels.h | 38 model labels | Notebook export |
+| agri_eye_class_info_vi.h | Vietnamese plant and condition names | Project |
+| agri_eye_model_data.h | Retained INT8 model | Notebook export |
+| Chirale_TensorFlowLite and TensorFlow sources | Inference runtime | Third-party code in the full bundle |
+
+Arduino, Wi-Fi, WebServer, camera, image conversion, heap, file system, and SD_MMC headers come from the ESP32 platform. The camera has no sensor receiver.
 
 ## NodeMCU-32S
 
-| Header | Implementation | Ngoại vi/trách nhiệm |
-|---|---|---|
-| `AgriEyeOledSH1106.h` | `AgriEyeOledSH1106.cpp` | SH1106 128×64, framebuffer, dò 0x3C/0x3D |
-| `LightSensorBH1750.h` | `LightSensorBH1750.cpp` | I²C, continuous high-resolution, raw→lux, reconnect |
-| `RainSensorMKE_S12.h` | `RainSensorMKE_S12.cpp` | GPIO35 ADC, lọc, hiệu chuẩn, phần trăm ướt |
-| `SoilMoistureMKE_S13.h` | `SoilMoistureMKE_S13.cpp` | GPIO34 ADC, lọc, hiệu chuẩn, phần trăm ẩm |
+Each [project driver](../../firmware/nodemcu-sensors) has a header and a matching C++ implementation.
 
-File `.ino` chỉ cấu hình và điều phối. `Arduino.h` và `Wire.h` thuộc board core. Không còn protocol/transmitter UART, Wi-Fi, HTTP hoặc DHT20.
+| Module | Function |
+| --- | --- |
+| AgriEyeOledSH1106 | 128 × 64 framebuffer and address detection at 0x3C or 0x3D |
+| LightSensorBH1750 | I2C reads, conversion to lux, reconnection |
+| RainSensorMKE_S12 | GPIO35 sampling, filtering, calibration, wetness |
+| SoilMoistureMKE_S13 | GPIO34 sampling, filtering, calibration, soil moisture |
 
-## Kết luận chính sách
-
-- Không cài thư viện ứng dụng/cảm biến từ Arduino Library Manager.
-- Mỗi ngoại vi có module `.h/.cpp` riêng.
-- Board core và compiler vẫn là điều kiện nền tảng; TFLM là mã bên thứ ba được vendor, không được tuyên bố là do nhóm tự viết.
-- Self-test khóa allowlist include, driver contracts, model hash, SD policy và sự vắng mặt của telemetry/sensor web.
+The sketch coordinates the drivers. Arduino and Wire come from the board core. The sensor board uses neither a UART telemetry transmitter nor a web server. The original source checks covered driver interfaces, allowed includes, model hashes, SD policy, and the removal of networked sensor reporting. See [third-party notices](THIRD_PARTY_NOTICES.md).

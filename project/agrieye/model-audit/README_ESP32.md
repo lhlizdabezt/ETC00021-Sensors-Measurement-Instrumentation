@@ -1,23 +1,18 @@
-# Tích hợp model AgriEye CAM38 vào ESP32-CAM
+# ESP32-CAM model interfaces
 
-- Status: `REVIEW_REQUIRED`
-- Deployment approved: `False`
-- Nếu giá trị trên là `False`, dừng tại đây và không thay model firmware.
+The version 8 files in this directory describe a rejected candidate. Leave the model in [the camera sketch](../firmware/esp32-cam) in place. The [model card](MODEL_CARD.md) explains the decision.
 
-1. Thay model/header/config bằng ba file `agri_eye_cam38_*` từ gói này.
-2. Bật PSRAM và dùng partition đủ chỗ.
-3. Chụp JPEG VGA, decode RGB888, center-crop 480x480 và resize bilinear 96x96.
-4. Quantize từng kênh RGB theo `agri_eye_cam38_config.h`.
-5. Sau `Invoke()`, lấy top-1/top-2; trả UNKNOWN nếu confidence < 0.325 hoặc margin < 0.020.
-6. Chỉ gọi suy luận theo nút `/api/infer`; không chạy liên tục cùng MJPEG.
+| Setting | Camera firmware | Version 8 candidate |
+| --- | ---: | ---: |
+| Minimum top-class probability | 0.700 | 0.325 |
+| Minimum gap between the two highest probabilities | 0.100 | 0.020 |
+| Model size in bytes | 154,864 | 159,696 |
 
-Operator resolver:
+The candidate thresholds served only to inspect errors. See the [firmware configuration](../firmware/esp32-cam/agri_eye_model_config.h) and [candidate configuration](agri_eye_cam38_config.h) for the constants.
 
-```cpp
-MicroMutableOpResolver<5> resolver;
-resolver.AddConv2D();
-resolver.AddDepthwiseConv2D();
-resolver.AddFullyConnected();
-resolver.AddMean();
-resolver.AddSoftmax();
-```
+1. Decode the 640 × 480 JPEG into RGB888, take the central 480 × 480 square, and resize it to 96 × 96 using bilinear interpolation.
+2. Keep RGB channel order. Both configurations use an input scale of 1 and zero point of −128, so a pixel value of 128 maps to 0.
+3. The [operator list](agri_eye_cam38_ops.txt) includes convolution, depthwise convolution, fully connected, mean, and softmax. The output probability is the signed byte plus 128, divided by 256.
+4. Compare the highest probability and the gap to the second-highest probability against the thresholds for that model. If either falls below its threshold, report the unknown class (−1).
+
+The camera serves inference on demand through the inference endpoint. A live MJPEG stream does not imply continuous classification.

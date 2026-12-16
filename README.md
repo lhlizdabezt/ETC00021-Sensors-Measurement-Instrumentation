@@ -9,11 +9,11 @@
   <img src="https://img.shields.io/badge/reports-Typst-f59e0b?style=flat-square" alt="Reports authored in Typst" />
 </p>
 
-# ETC00021 - Sensors, Measurement and Instrumentation
+# ETC00021 — Sensors, Measurement, and Instrumentation
 
 This repository is the public academic record for **ETC00021 Sensors, Measurement, and Instrumentation** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. Its main project is **AgriEye**, an offline ESP32-based prototype that combines environmental sensing, an OLED sensor node, local camera streaming and 38-class plant-leaf inference.
 
-Start with the AgriEye bench images and model results below. The repository includes the application firmware, training notebook, model audit, KiCad files, and course submissions. The submitted reports and slides retain their original Vietnamese text.
+Start with the AgriEye bench images and model results below. The repository includes the application firmware, training notebook, model audit, KiCad files, and course submissions. The submitted reports and slides retain their original Vietnamese text. The [setup guide](project/agrieye/docs/firmware-qa/README_FIRST.md) and [model card](project/agrieye/model-audit/MODEL_CARD.md) explain the project in English.
 
 ## Project evidence
 
@@ -34,8 +34,8 @@ Start with the AgriEye bench images and model results below. The repository incl
     <td width="50%"><img src="project/agrieye/report/assets/field_20260820_093302.jpg" alt="AgriEye field-sensor prototype evidence" width="100%" /></td>
   </tr>
   <tr>
-    <td align="center">Shared sensor-node KiCad preview; contribution attribution is listed below</td>
-    <td align="center">Field-sensor prototype evidence from the AgriEye course project</td>
+    <td align="center">Sensor-node schematic by Nguyen Tuan Kiet</td>
+    <td align="center">AgriEye field sensor prototype</td>
   </tr>
 </table>
 
@@ -52,17 +52,17 @@ Start with the AgriEye bench images and model results below. The repository incl
 
 ## Model status: review required
 
-The multidomain INT8 candidate remains under review. The clean and field results below use different data and numeric formats.
+The team retained the previous camera model. The proposed INT8 replacement failed the field and unknown-rejection checks. The team evaluated it on PlantSeg, PlantWild, and PlantDoc. The clean PlantVillage run used different images and floating-point inference.
 
 | Metric | Recorded result |
 |---|---:|
-| PlantVillage clean float accuracy | 91.60% |
-| Held-out field INT8 accuracy | 16.41% |
-| Held-out field INT8 macro-F1 on present classes | 13.88% |
+| PlantVillage clean float accuracy | 15,452 of 16,869 (91.60%) |
+| Held-out field INT8 accuracy | 317 of 1,932 (16.41%) |
+| Held-out field INT8 macro F1 across 31 represented classes | 0.1388 |
 | Held-out unknown rejection | 80.17% |
 | Deployment decision | `REVIEW_REQUIRED` / `deployment_approved=false` |
 
-The firmware release therefore retains the previously approved embedded model. See the [model card](project/agrieye/model-audit/MODEL_CARD.md), [metrics](project/agrieye/model-audit/metrics.json) and [validation record](project/agrieye/docs/firmware-qa/MODEL_V8_V9_V10_VALIDATION.md) before interpreting any accuracy figure.
+See the [model card](project/agrieye/model-audit/MODEL_CARD.md), [metrics](project/agrieye/model-audit/metrics.json) and [validation record](project/agrieye/docs/firmware-qa/MODEL_V8_V9_V10_VALIDATION.md) before interpreting any accuracy figure.
 
 ## BPW34 photodiode study
 
@@ -107,17 +107,26 @@ typst compile assignments/photodiode/main.typ build/review/bpw34-report.pdf
 
 The Git tree contains the application-specific source for review. Download the [AgriEye v3.4.0 complete QA bundle](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/releases/download/v1.0.0/AgriEye_v3.4.0_complete_QA_bundle.zip) for the vendored TensorFlow Lite Micro tree, prebuilt binaries, and Windows flasher.
 
-Before flashing:
+For a custom build, follow the [board setup instructions](project/agrieye/docs/firmware-qa/README_FIRST.md). Editing a sketch does not change a prebuilt binary.
 
 1. Set `WIFI_SSID` and `WIFI_PASSWORD` in `AgriEye_ESP32CAM_Portable.ino`, or leave the station credentials unchanged to use access-point mode.
 2. Replace `CHANGE_ME_BEFORE_FLASHING` with a strong access-point password of at least eight characters.
 3. Select the correct ESP32 board and serial port.
 4. Use a stable 5 V supply and verify wiring against the schematic.
-5. Treat browser-mock and clean-build results as software evidence only; complete the hardware tests listed in the QA report.
+5. Run the physical tests in the [QA record](project/agrieye/docs/firmware-qa/QA_REPORT.md). The original web tests used simulated responses.
 
-### 4. Reproduce the model audit
+### 4. Check the saved results
 
-Open [`AgriEye_OV2640_38Class_Field_Adapt_INT8.ipynb`](project/agrieye/training/AgriEye_OV2640_38Class_Field_Adapt_INT8.ipynb) in Kaggle or Jupyter. Dataset licenses and paths must be configured separately; this repository deliberately does not redistribute dataset images. A candidate may replace the firmware model only after all field, INT8 and open-set gates pass.
+Run these two checks from the repository root with Python 3.11 or later. Both use the standard library.
+
+~~~bash
+python project/agrieye/model-audit/check_results.py
+python project/agrieye/training/validate_notebook_release.py
+~~~
+
+The first check reads the version 8 metrics, verifies the test counts, and compares the candidate model with the model embedded in the firmware. The second checks the structure and data separation rules of the later version 10.1 notebook. Neither check trains a model or runs the camera.
+
+To study the training procedure, open [`AgriEye_OV2640_38Class_Field_Adapt_INT8.ipynb`](project/agrieye/training/AgriEye_OV2640_38Class_Field_Adapt_INT8.ipynb) in Kaggle or Jupyter. Review the dataset licenses and configure the paths separately. The repository excludes training images. A candidate may replace the firmware model only after all field, INT8 and open-set gates pass.
 
 ## Reports and authorship
 
@@ -133,13 +142,13 @@ The signed course allocation is preserved in [`work-assignment.pdf`](project/agr
 ## Frequently asked questions
 
 **Is AgriEye production-ready?**  
-No. It is an academic prototype. Hardware endurance, calibration, latency, memory and field accuracy still require controlled validation.
+AgriEye is an academic prototype. Hardware endurance, calibration, latency, memory use, and field accuracy still require controlled validation.
 
 **Why is the complete TensorFlow Lite source not committed?**  
 The full verified dependency tree is packaged in the release asset. Keeping it out of Git avoids a large vendored-history duplicate while retaining a reproducible course deliverable.
 
 **Why do some documents remain in Vietnamese?**  
-They are the original faculty submissions. Translating them would alter the assessed artifact; this README provides the English navigation and evidence summary.
+They are the original faculty submissions. This English guide keeps the assessed files intact.
 
 ## Academic and safety notice
 
